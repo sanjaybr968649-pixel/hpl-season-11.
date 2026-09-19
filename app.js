@@ -1,8 +1,8 @@
 const HPL={teams:[
-{name:'Royal Kings',logo:'assets/royal-kings.svg',captain:'Sanjay',ground:'M. Chinnaswamy Stadium, Bengaluru'},
-{name:'Titans',logo:'assets/titans.svg',captain:'Yashas',ground:'Narendra Modi Stadium, Ahmedabad'},
-{name:'Chesara',logo:'assets/chesara.svg',captain:'Likith',ground:'Rajiv Gandhi International Cricket Stadium, Hyderabad'},
-{name:'Stars',logo:'assets/stars.svg',captain:'Karan',ground:'Rajasthan International Stadium, Jaipur'}],
+{name:'Royal Kings',logo:'royal-kings.png',captain:'Sanjay',ground:'M. Chinnaswamy Stadium, Bengaluru'},
+{name:'Titans',logo:'titans.png',captain:'Yashas',ground:'Narendra Modi Stadium, Ahmedabad'},
+{name:'Chesara',logo:'chesara.png',captain:'Likith',ground:'Rajiv Gandhi International Cricket Stadium, Hyderabad'},
+{name:'Stars',logo:'stars.png',captain:'Karan',ground:'Rajasthan International Stadium, Jaipur'}],
 players:[
 ['Sanjay B R','Sanjay','Royal Kings','Mandya, Karnataka','All-Rounder','Right-Hand Batsman','Right-Arm Fast Bowler','02',1,4,402,1,206,0,1],['Darshan','Darshan','Royal Kings','Tumkur, Karnataka','All-Rounder','Right-Hand Batsman','Right-Arm Off-Spin','46',0,4,42,17,38,0,0],['Jacob Bethell','Bethell','Royal Kings','','All-Rounder','Left-Hand Batsman','', '',0,4,181,0,60,2,0],['Jordan Cox','Cox','Royal Kings','','Batsman','','','',0,4,51,0,31,0,0],['Jasprit Bumrah','Bumrah','Royal Kings','','Bowler','','Right-Arm Fast Bowler','',0,4,45,0,34,0,0],['Bhuvneshwar Kumar','Bhuvi','Royal Kings','','Bowler','','Right-Arm Medium-Fast','',0,0,0,0,0,0,0],['Rashid Khan','Rashid','Royal Kings','','All-Rounder','','Right-Arm Leg Spin','',0,0,0,0,0,0,0],['Rajat Patidar','Patidar','Royal Kings','','Batsman','Right-Hand Batsman','','',0,0,0,0,0,0,0],
 ['Yashas','Yashas','Titans','Tumkur, Karnataka','All-Rounder','Right-Hand Batsman','Right-Arm Medium-Fast Bowler','07',1,3,148,0,124,0,1],['Shubman Gill','S. Gill','Titans','','Batsman','Right-Hand Batsman','','',0,3,105,0,65,1,0],['Vishnu','Vishnu','Titans','Chitradurga, Karnataka','Batsman','Right-Hand Batsman','Right-Arm Fast-Medium Bowler','18',0,3,62,0,46,0,0],['Sai','Sai','Titans','','Batsman','','','',0,3,60,0,40,0,0],['Manav Suthar','Manav Suthar','Titans','','Bowler','','Left-Arm Spin','',0,3,46,9,30,0,0],['Phil Salt','Salt','Titans','','Wicket-Keeper Batter','Right-Hand Batsman','','',0,0,0,0,0,0,0],['Prince Yadav','Prince Yadav','Titans','','All-Rounder','','','',0,0,0,0,0,0,0],['Angkrish Raghuvanshi','Raghuvanshi','Titans','','Batsman','Right-Hand Batsman','','',0,0,0,0,0,0,0],
